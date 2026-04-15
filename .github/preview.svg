@@ -1,0 +1,180 @@
+<svg width="900" height="500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <defs>
+    <style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }</style>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a0e14"/>
+    </linearGradient>
+    <linearGradient id="sidebar-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#13181f"/>
+    </linearGradient>
+    <linearGradient id="node-trigger" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3a2a"/>
+      <stop offset="100%" stop-color="#162d22"/>
+    </linearGradient>
+    <linearGradient id="node-action" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a2a3e"/>
+      <stop offset="100%" stop-color="#141f30"/>
+    </linearGradient>
+    <linearGradient id="node-cond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a2e14"/>
+      <stop offset="100%" stop-color="#2d2410"/>
+    </linearGradient>
+    <linearGradient id="node-out" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a1a3e"/>
+      <stop offset="100%" stop-color="#22142e"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="500" fill="url(#bg)"/>
+
+  <!-- Dot grid pattern -->
+  <pattern id="dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="10" cy="10" r="0.8" fill="#21262d"/>
+  </pattern>
+  <rect x="220" width="680" height="500" fill="url(#dots)"/>
+
+  <!-- Top Bar -->
+  <rect width="900" height="48" fill="#161b22"/>
+  <rect y="46" width="900" height="2" fill="#21262d"/>
+  <!-- Logo -->
+  <rect x="12" y="10" width="28" height="28" rx="7" fill="url(#node-action)"/>
+  <text x="26" y="28" font-size="14" text-anchor="middle" fill="#58a6ff">⬡</text>
+  <text x="50" y="30" font-size="15" fill="#e6edf3" font-weight="600">NodeFlow</text>
+  <!-- Toolbar items -->
+  <rect x="220" y="12" width="32" height="24" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="236" y="28" font-size="11" fill="#8b949e" text-anchor="middle">↩</text>
+  <rect x="258" y="12" width="32" height="24" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="274" y="28" font-size="11" fill="#8b949e" text-anchor="middle">↪</text>
+  <text x="320" y="30" font-size="12" fill="#8b949e">6 nodes  ·  7 edges</text>
+  <!-- Export button -->
+  <rect x="770" y="11" width="116" height="26" rx="6" fill="#1f6feb" />
+  <text x="828" y="28" font-size="13" fill="white" text-anchor="middle" font-weight="500">↓  Export JSON</text>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="48" width="220" height="452" fill="url(#sidebar-grad)"/>
+  <rect x="218" y="48" width="2" height="452" fill="#21262d"/>
+  <text x="14" y="76" font-size="11" fill="#8b949e" font-weight="600" letter-spacing="1">TRIGGERS</text>
+  <rect x="10" y="84" width="196" height="34" rx="7" fill="#1a3a2a" stroke="#2ea043" stroke-width="1"/>
+  <text x="30" y="106" font-size="13" fill="#3fb950">⚡ Webhook</text>
+  <rect x="10" y="124" width="196" height="34" rx="7" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="30" y="146" font-size="13" fill="#8b949e">🕐 Schedule</text>
+
+  <text x="14" y="180" font-size="11" fill="#8b949e" font-weight="600" letter-spacing="1">ACTIONS</text>
+  <rect x="10" y="188" width="196" height="34" rx="7" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="30" y="210" font-size="13" fill="#8b949e">🌐 HTTP Request</text>
+  <rect x="10" y="228" width="196" height="34" rx="7" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="30" y="250" font-size="13" fill="#8b949e">⚙ Transform Data</text>
+
+  <text x="14" y="286" font-size="11" fill="#8b949e" font-weight="600" letter-spacing="1">CONDITIONS</text>
+  <rect x="10" y="294" width="196" height="34" rx="7" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="30" y="316" font-size="13" fill="#8b949e">⑃ If / Else</text>
+
+  <text x="14" y="354" font-size="11" fill="#8b949e" font-weight="600" letter-spacing="1">OUTPUTS</text>
+  <rect x="10" y="362" width="196" height="34" rx="7" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="30" y="384" font-size="13" fill="#8b949e">🔔 Notify</text>
+  <rect x="10" y="402" width="196" height="34" rx="7" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="30" y="424" font-size="13" fill="#8b949e">📄 Log Output</text>
+
+  <!-- ===== CANVAS NODES ===== -->
+
+  <!-- Node 1: Webhook Trigger -->
+  <g filter="url(#glow)">
+    <rect x="270" y="90" width="168" height="100" rx="10" fill="url(#node-trigger)" stroke="#2ea043" stroke-width="1.5"/>
+    <rect x="270" y="90" width="168" height="32" rx="10" fill="#2ea043"/>
+    <rect x="270" y="108" width="168" height="14" fill="#2ea043"/>
+    <text x="285" y="112" font-size="12" fill="white" font-weight="600">⚡ Webhook Trigger</text>
+    <text x="285" y="140" font-size="11" fill="#8b949e">Method</text>
+    <text x="360" y="140" font-size="11" fill="#c9d1d9">POST</text>
+    <text x="285" y="157" font-size="11" fill="#8b949e">Path</text>
+    <text x="360" y="157" font-size="11" fill="#c9d1d9">/api/hook</text>
+    <text x="285" y="174" font-size="11" fill="#8b949e">Auth</text>
+    <text x="360" y="174" font-size="11" fill="#3fb950">Bearer</text>
+    <!-- Output handle -->
+    <circle cx="438" cy="140" r="6" fill="#2ea043" stroke="#0d1117" stroke-width="2"/>
+  </g>
+
+  <!-- Node 2: HTTP Request -->
+  <g>
+    <rect x="510" y="68" width="168" height="100" rx="10" fill="url(#node-action)" stroke="#1f6feb" stroke-width="1.5"/>
+    <rect x="510" y="68" width="168" height="32" rx="10" fill="#1f6feb"/>
+    <rect x="510" y="86" width="168" height="14" fill="#1f6feb"/>
+    <text x="526" y="90" font-size="12" fill="white" font-weight="600">🌐 HTTP Request</text>
+    <text x="526" y="118" font-size="11" fill="#8b949e">URL</text>
+    <text x="560" y="118" font-size="11" fill="#c9d1d9">api.service.com</text>
+    <text x="526" y="135" font-size="11" fill="#8b949e">Method</text>
+    <text x="575" y="135" font-size="11" fill="#c9d1d9">GET</text>
+    <text x="526" y="152" font-size="11" fill="#8b949e">Timeout</text>
+    <text x="575" y="152" font-size="11" fill="#c9d1d9">5000ms</text>
+    <circle cx="510" cy="118" r="6" fill="#1f6feb" stroke="#0d1117" stroke-width="2"/>
+    <circle cx="678" cy="118" r="6" fill="#1f6feb" stroke="#0d1117" stroke-width="2"/>
+  </g>
+
+  <!-- Node 3: If/Else Condition -->
+  <g filter="url(#glow)">
+    <rect x="510" y="210" width="168" height="110" rx="10" fill="url(#node-cond)" stroke="#d29922" stroke-width="2"/>
+    <rect x="510" y="210" width="168" height="32" rx="10" fill="#d29922"/>
+    <rect x="510" y="228" width="168" height="14" fill="#d29922"/>
+    <text x="526" y="232" font-size="12" fill="white" font-weight="600">⑃ If / Else</text>
+    <text x="526" y="262" font-size="11" fill="#8b949e">Condition</text>
+    <text x="526" y="279" font-size="11" fill="#c9d1d9">status === 200</text>
+    <text x="526" y="296" font-size="11" fill="#3fb950">✓ True</text>
+    <text x="620" y="296" font-size="11" fill="#f85149">✗ False</text>
+    <circle cx="510" cy="265" r="6" fill="#d29922" stroke="#0d1117" stroke-width="2"/>
+    <circle cx="678" cy="280" r="6" fill="#3fb950" stroke="#0d1117" stroke-width="2"/>
+    <circle cx="678" cy="305" r="6" fill="#f85149" stroke="#0d1117" stroke-width="2"/>
+  </g>
+
+  <!-- Node 4: Notify Output -->
+  <g>
+    <rect x="750" y="195" width="132" height="80" rx="10" fill="url(#node-out)" stroke="#bc8cff" stroke-width="1.5"/>
+    <rect x="750" y="195" width="132" height="28" rx="10" fill="#6e40c9"/>
+    <rect x="750" y="209" width="132" height="14" fill="#6e40c9"/>
+    <text x="765" y="213" font-size="12" fill="white" font-weight="600">🔔 Notify</text>
+    <text x="765" y="243" font-size="11" fill="#8b949e">Channel</text>
+    <text x="815" y="243" font-size="11" fill="#c9d1d9">Slack</text>
+    <text x="765" y="260" font-size="11" fill="#8b949e">Template</text>
+    <text x="815" y="260" font-size="11" fill="#c9d1d9">success</text>
+    <circle cx="750" cy="250" r="6" fill="#bc8cff" stroke="#0d1117" stroke-width="2"/>
+  </g>
+
+  <!-- Node 5: Log Output -->
+  <g>
+    <rect x="750" y="315" width="132" height="80" rx="10" fill="url(#node-out)" stroke="#bc8cff" stroke-width="1.5"/>
+    <rect x="750" y="315" width="132" height="28" rx="10" fill="#6e40c9"/>
+    <rect x="750" y="329" width="132" height="14" fill="#6e40c9"/>
+    <text x="765" y="333" font-size="12" fill="white" font-weight="600">📄 Log Output</text>
+    <text x="765" y="363" font-size="11" fill="#8b949e">Level</text>
+    <text x="800" y="363" font-size="11" fill="#f85149">error</text>
+    <text x="765" y="380" font-size="11" fill="#8b949e">Format</text>
+    <text x="800" y="380" font-size="11" fill="#c9d1d9">JSON</text>
+    <circle cx="750" cy="355" r="6" fill="#bc8cff" stroke="#0d1117" stroke-width="2"/>
+  </g>
+
+  <!-- Edges / connections -->
+  <!-- Trigger → HTTP -->
+  <path d="M 438 140 C 474 140 474 118 510 118" stroke="#2ea043" stroke-width="2" fill="none" opacity="0.8"/>
+  <!-- Trigger → Condition -->
+  <path d="M 438 140 C 474 140 474 265 510 265" stroke="#2ea043" stroke-width="2" fill="none" opacity="0.6"/>
+  <!-- HTTP → Condition -->
+  <path d="M 678 118 C 694 118 694 265 510 265" stroke="#1f6feb" stroke-width="2" fill="none" opacity="0.8" stroke-dasharray="5,3"/>
+  <!-- Condition True → Notify -->
+  <path d="M 678 280 C 714 280 714 250 750 250" stroke="#3fb950" stroke-width="2" fill="none" opacity="0.8"/>
+  <!-- Condition False → Log -->
+  <path d="M 678 305 C 714 305 714 355 750 355" stroke="#f85149" stroke-width="2" fill="none" opacity="0.8"/>
+
+  <!-- MiniMap -->
+  <rect x="724" y="430" width="152" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="733" y="444" font-size="9" fill="#8b949e">MINIMAP</text>
+  <rect x="730" y="450" width="35" height="14" rx="2" fill="#2ea043" opacity="0.6"/>
+  <rect x="775" y="446" width="30" height="14" rx="2" fill="#1f6feb" opacity="0.6"/>
+  <rect x="775" y="464" width="30" height="16" rx="2" fill="#d29922" opacity="0.6"/>
+  <rect x="810" y="450" width="24" height="12" rx="2" fill="#6e40c9" opacity="0.6"/>
+  <rect x="810" y="464" width="24" height="12" rx="2" fill="#6e40c9" opacity="0.6"/>
+</svg>
